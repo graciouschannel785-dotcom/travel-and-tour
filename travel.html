@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRAVEL AND TOUR</title>
+    <link rel="stylesheet" href="travel.css">
+    <link rel="shortcut icon" href="image/travel-svgrepo-com.svg" type="image/x-icon">
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav>
+    <h1>Travel<span>Pee</span></h1>
+    <ul>
+        <li><a href="travel.html">Home</a></li>
+        <li><a href="package.html">Packages</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Explore The World</h1>
+        <p>Discover amazing places with us</p>
+        <button class="btn">Start Your Journey</button>
+    </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section">
+    <h2>Popular Destinations</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <h3>Paris</h3>
+            <p>Experience the city of love and lights.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+            <h3>Dubai</h3>
+            <p>Luxury lifestyle and stunning skyscrapers.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <h3>Maldives</h3>
+            <p>Relax on beautiful beaches and blue waters.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p> 2026 Travel Pee </p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+// SCROLL ANIMATION
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    let triggerBottom = window.innerHeight * 0.8;
+
+    cards.forEach(card => {
+        const boxTop = card.getBoundingClientRect().top;
+
+        if(boxTop < triggerBottom){
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
